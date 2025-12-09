@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order #10045 Details - Staff</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-staff-placeholder"></div>
+
+    <main>
+        <div class="container" style="max-width: 900px;">
+            
+            <div class="order-header">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 0;">Order #10045: 3-Tier Wedding Cake</h1>
+                    <p style="font-size: 1.2rem; margin-top: 5px;"><strong>Customer:</strong> John Doe (713-555-1234)</p>
+                </div>
+                <div style="text-align: right;">
+                    <p style="font-size: 1.2rem;"><strong>Pickup By:</strong> Nov 8, 2025, 2:00 PM</p>
+                    <p style="font-weight: bold; color: green;">Status: BAKING</p>
+                </div>
+            </div>
+
+            <div class="order-details-container">
+                
+                <div class="order-column">
+                    <h3 class="details-heading">Cake Tier Details </h3>
+                    
+                    <div class="tier-card-display">
+                        <h4 class="tier-title">Tier 1 (Bottom Layer)</h4>
+                        <ul>
+                            <li><strong>Size:</strong> 14-inch Round Double Layer</li>
+                            <li><strong>Cake Flavor:</strong> Devil's Food Chocolate</li>
+                            <li><strong>Filling:</strong> Two layers of Raspberry Mousse</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tier-card-display">
+                        <h4 class="tier-title">Tier 2 (Middle Layer)</h4>
+                        <ul>
+                            <li><strong>Size:</strong> 10-inch Round Double Layer</li>
+                            <li><strong>Cake Flavor:</strong> Almond</li>
+                            <li><strong>Filling:</strong> Lemon Curd</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier-card-display">
+                        <h4 class="tier-title">Tier 3 (Top Layer)</h4>
+                        <ul>
+                            <li><strong>Size:</strong> 6-inch Round Double Layer</li>
+                            <li><strong>Cake Flavor:</strong> Vanilla</li>
+                            <li><strong>Filling:</strong> No Filling</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="details-heading">Overall Decorations</h3>
+                    <div class="tier-card-display">
+                        <ul>
+                            <li><strong>Writing:</strong> "Congratulations!" in Gold</li>
+                            <li><strong>Flowers:</strong> Buttercream Flowers (Baby Pink), Silk Roses (Top)</li>
+                            <li><strong>Accents:</strong> Ribbons (Silver) at base of each tier</li>
+                            <li><strong>Edible Photo:</strong> Edible Photo (customer_photo_45.jpg) to be applied to Tier 2.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="order-column">
+                    <h3 class="details-heading">Actions & Tracking</h3>
+                    <div class="tier-card-display">
+                        <div class="form-group">
+                            <label for="update-status"><strong>Update Order Status</strong></label>
+                            <select id="update-status">
+                                <option value="pending">Pending</option>
+                                <option value="baking" selected>Baking (Current)</option>
+                                <option value="decorating">To Decorating</option>
+                                <option value="approval">Ready for Final Approval</option>
+                                <option value="ready">Ready for Pickup</option>
+                            </select>
+                        </div>
+                        <button type="button" class="btn" id="update-status-btn" style="width: 100%;">Update Status</button>
+                        <p id="update-success" style="color: green;"></p>
+                        <hr style="border-top: 1px solid var(--border-color); border-bottom: none; margin: 20px 0;">
+                        <p><strong>Last employee to work on order:</strong></p>
+                        <p>James (Bakery Manager)</p>
+                    </div>
+
+                    <h3 class="details-heading">Customer "Example Copy" </h3>
+                    <div class="tier-card-display">
+                        <p>Customer provided this photo as an example:</p>
+                        
+                        <p style="text-align: center; font-style: italic;">(example_cake.jpg)</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

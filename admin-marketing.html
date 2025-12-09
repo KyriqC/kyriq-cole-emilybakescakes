@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Lists - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <h1 style="color: var(--primary-color);">Customer Marketing Lists</h1>
+            <p>Fulfills the requirement to "pull up email lists and phone number lists".</p>
+
+            <div class="card" style="margin-top: 30px;">
+                <h3 class="card-title">Generate Customer Lists</h3>
+                <div class="form-group">
+                    <label for="list-type">Select List Type:</label>
+                    <select id="list-type">
+                        <option value="email">All Customer Emails</option>
+                        <option value="phone">All Customer Phone Numbers</option>
+                        <option value="corporate-email">Corporate Customer Emails</option>
+                    </select>
+                </div>
+                <button type="button" class="btn" id="generate-list-btn">Generate List</button>
+                
+                <div class="form-group" style="margin-top: 20px; display: none;" id="list-output-container">
+                    <label for="list-output">Generated List (Prototype)</label>
+                    <textarea id="list-output" rows="10" readonly></textarea>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Report - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <h1 style="color: var(--primary-color);">Product Report: Top by Volume</h1>
+            <p>Sales from Nov 1 - Nov 9, 2025</p>
+            <div class="form-group" style="max-width: 300px;">
+    <label for="sort-by">View By:</label>
+    <select id="sort-by">
+        <option value="volume">Top by Volume (Rank)</option>
+        <option value="category">Group by Category</option>
+        <option value="alpha">Alphabetical</option>
+    </select>
+</div>
+
+            <table class="order-table" style="margin-top: 20px;">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Product / Flavor</th>
+                        <th>Category</th>
+                        <th>Units Sold</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Devil's Food Chocolate</td>
+                        <td>Cake Flavor</td>
+                        <td>35</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Raspberry Mousse</td>
+                        <td>Filling</td>
+                        <td>31</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>8-inch Round Double Layer</td>
+                        <td>Cake Size</td>
+                        <td>28</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Lemon Curd</td>
+                        <td>Filling</td>
+                        <td>25</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

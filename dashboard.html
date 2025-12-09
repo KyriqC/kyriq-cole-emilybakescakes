@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Emily Bakes Cake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-customer-placeholder"></div>
+
+    <main>
+        <div class="container">
+            
+            <h1 style="color: var(--primary-color);">Welcome Back, Customer!</h1>
+            <p>This is your customer dashboard. From here you can see your past orders or start a new one.</p>
+            
+            <a href="order.html" class="btn" style="margin-top: 20px;">Start a New Custom Order</a>
+
+            <h2 style="color: var(--primary-color); margin-top: 40px;">Your Order History</h2>
+            
+            <a href="customer-order-details.html" class="card-link">
+                <div class="card card-order-item">
+                    <p><strong>Order #10045: 3-Tier Wedding Cake</strong></p>
+                    <p>Status: <span class="status-baking">Baking</span></p>
+                </div>
+            </a>
+            
+            <a href="#" class="card-link">
+                <div class="card card-order-item">
+                    <p><strong>Order #10032: Custom Birthday Cake</strong></p>
+                    <p>Status: <span class="status-complete">Ready For Pickup</span></p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

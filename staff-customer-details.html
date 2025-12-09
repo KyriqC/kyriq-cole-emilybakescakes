@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Details - Staff</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-staff-placeholder"></div>
+
+    <main>
+        <section class="card">
+        <h2>Customer Profile</h2>
+        <p><strong>Name:</strong> Jane Doe</p>
+        <p><strong>Phone:</strong> (713) 555-0123</p>
+        <p><strong>Email:</strong> jane.doe@example.com</p>
+        <p><strong>Customer Since:</strong> 03/12/2024</p>
+        </section>
+
+        <div class="container">
+            <div class="staff-header">
+                <h1 style="color: var(--primary-color);">Customer: John Doe (Retail)</h1>
+                <a href="staff-add-customer.html?edit=true&name=John%20Doe&phone=713-555-1234&email=customer@emily.com&type=retail&discount=none" class="btn btn-secondary">Edit Customer</a>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <h3 class="card-title">Contact Information</h3>
+                <p><strong>Phone:</strong> 713-555-1234</p>
+                <p><strong>Email:</strong> customer@emily.com</p>
+                <p><strong>Discount:</strong> None</p>
+            </div>
+
+            <h2 style="color: var(--primary-color);">Order History</h2>
+            <p>Viewing past orders helps anticipate customer desires and increase retention.</p>
+
+            <table class="order-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Order Date</th>
+                        <th>Item</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#10045</td>
+                        <td>11/02/2025</td>
+                        <td>3-Tier Wedding Cake</td>
+                        <td><span class="status-baking">Baking</span></td>
+                        <td><a href="staff-order-details.html" class="btn btn-secondary btn-small">View Order</a></td>
+                    </tr>
+                    <tr>
+                        <td>#10032</td>
+                        <td>08/15/2025</td>
+                        <td>Custom Birthday Cake</td>
+                        <td><span class="status-complete">Delivered</span></td>
+                        <td><a href="#" class="btn btn-secondary btn-small">View Order</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Order Queue - Staff</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-staff-placeholder"></div>
+
+    <main>
+        <div class="container">
+            
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 30px;">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 5px;">Master Order Queue</h1>
+                    <p style="color: #666;">Real-time production schedule.</p>
+                </div>
+                <div>
+                    <button class="btn-secondary" onclick="window.location.reload();">
+                        &#x21bb; Refresh Queue
+                    </button>
+                    <a href="staff-new-order.html" class="btn" style="margin-left: 10px;">+ New Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 15px; margin-top: 20px; display: flex; gap: 15px; align-items: center; background: #f8f9fa;">
+                <div style="flex-grow: 1;">
+                    <label for="queue-search" style="font-weight: bold; font-size: 0.9rem;">Search Order / Customer:</label>
+                    <input type="search" id="queue-search" placeholder="e.g. 'Wedding', 'John', '#10045'" style="margin-top: 5px;">
+                </div>
+                <div>
+                    <label for="status-filter" style="font-weight: bold; font-size: 0.9rem;">Filter by Status:</label>
+                    <select id="status-filter" style="margin-top: 5px; padding: 11px;">
+                        <option value="all">All Active Orders</option>
+                        <option value="baking">Baking</option>
+                        <option value="decorating">Decorating</option>
+                        <option value="pending">Pending</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 0; overflow: hidden; border-top: 3px solid var(--primary-color);">
+                <table class="report-table" style="margin-top: 0;">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Due Date/Time</th>
+                            <th>Product Info</th>
+                            <th>Status</th>
+                            <th>Last Updated By</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>#10045</strong></td>
+                            <td>John Doe</td>
+                            <td style="color: #d9534f; font-weight: bold;">Nov 8, 2:00 PM</td>
+                            <td>3-Tier Wedding Cake</td>
+                            <td>
+                                <span style="background: #fff3cd; color: #856404; padding: 5px 10px; border-radius: 4px; font-weight: bold; border: 1px solid #ffeeba;">
+                                    &#128293; Baking
+                                </span>
+                            </td>
+                            <td>James</td>
+                            <td><a href="staff-order-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View Details</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#10046</strong></td>
+                            <td>Jane Smith</td>
+                            <td>Nov 9, 12:00 PM</td>
+                            <td>Custom Birthday Sheet</td>
+                            <td>
+                                <span style="background: #d1ecf1; color: #0c5460; padding: 5px 10px; border-radius: 4px; font-weight: bold; border: 1px solid #bee5eb;">
+                                    &#127912; Decorating
+                                </span>
+                            </td>
+                            <td>Emily</td>
+                            <td><a href="staff-order-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View Details</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#10047</strong></td>
+                            <td>Kyriq Cole</td>
+                            <td>Nov 10, 5:00 PM</td>
+                            <td>2 Dozen Cupcakes</td>
+                            <td>
+                                <span style="background: #e2e3e5; color: #383d41; padding: 5px 10px; border-radius: 4px; font-weight: bold; border: 1px solid #d6d8db;">
+                                    &#9203; Pending
+                                </span>
+                            </td>
+                            <td>Sales Staff</td>
+                            <td><a href="staff-order-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View Details</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

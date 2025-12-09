@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Order Details - Emily Bakes Cake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-customer-placeholder"></div>
+
+    <main>
+        <div class="container" style="max-width: 900px;">
+            
+            <div class="order-header">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 0;">Your Order: #10045</h1>
+                    <p style="font-size: 1.2rem; margin-top: 5px;"><strong>Pickup Date:</strong> Nov 8, 2025, 2:00 PM</p>
+                </div>
+                <div style="text-align: right;">
+                    <p style="font-size: 1.2rem;"><strong>Status:</strong></p>
+                    <p id="order-status" class="status-baking" style="font-size: 1.2rem;">Baking</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <h3 class="card-title">Order Summary</h3>
+                <div class="receipt-item">
+                    <span><strong>Tier 1:</strong> 14-inch Round Double Layer</span>
+                    <span>$140.00</span>
+                </div>
+                <ul class="receipt-details">
+                    <li>Flavor: Devil's Food Chocolate</li>
+                    <li>Filling: Two layers of Raspberry Mousse</li>
+                </ul>
+
+                <div class="receipt-item">
+                    <span><strong>Tier 2:</strong> 10-inch Round Double Layer</span>
+                    <span>$60.00</span>
+                </div>
+                <ul class="receipt-details">
+                    <li>Flavor: Almond</li>
+                    <li>Filling: Lemon Curd</li>
+                </ul>
+                <hr class="receipt-hr">
+                <div class="receipt-item total deposit">
+                    <span><strong>Estimated Total:</strong></span>
+                    <span>$200.00</span>
+                </div>
+            </div>
+
+            <div id="change-request-section" class="card">
+                <h3 class="card-title">Modify Your Order</h3>
+                <p>As long as your order has not entered the "Decorating" phase, you can request changes. Staff will review and contact you to confirm.</p>
+                
+                <form id="change-request-form">
+                    <div class="form-group">
+                        <label for="change-request-text"><strong>Describe your requested change:</strong></label>
+                        <textarea id="change-request-text" rows="4" placeholder="e.g., 'Please change the writing to 'Happy 50th Anniversary!' or 'Can I change the filling in Tier 2 to Lemon Curd?'" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Submit Change Request</button>
+                    <button type="button" id="cancel-order-btn" class="btn btn-danger" style="margin-left: 10px;">Request Cancellation</button>
+                </form>
+                
+                <div id="change-request-success" style="display: none; padding: 20px; background-color: #f4f4f4; border-radius: 8px; text-align: center; margin-top: 20px;">
+                    <strong style="color: var(--primary-color);">Your request has been sent!</strong>
+                    <p>A staff member will review your request and contact you shortly to confirm.</p>
+                </div>
+            </div>
+
+            <div id="change-request-locked" class="card" style="display: none;">
+                <h3 class="card-title">Modify Your Order</h3>
+                <p>This order is now in the decorating/final phase and can no longer be modified through the website. Please contact the store directly if you have an urgent request.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

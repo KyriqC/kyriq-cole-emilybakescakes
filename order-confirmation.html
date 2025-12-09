@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Your Order - Emily Bakes Cake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-customer-placeholder"></div>
+
+    <main>
+        <div class="form-container" style="max-width: 700px;">
+            <h2 style="text-align: center; color: var(--primary-color);">Confirm Your Order</h2>
+            <p style="text-align: center;">Please review your order details below. A 50% deposit is required to finalize this order.</p>
+
+            <div id="receipt">
+                <h3 class="receipt-title">Order Summary (Pending)</h3>
+                <p><strong>Customer:</strong> (Guest)</p>
+                <p><strong>Pickup Date:</strong> 11/10/2025, 3:00 PM</p>
+                
+                <hr class="receipt-hr">
+                
+                <div class="receipt-item">
+                    <span><strong>Tier 1:</strong> 10-inch Round Double Layer</span>
+                    <span>$60.00</span>
+                </div>
+                <ul class="receipt-details">
+                    <li>Flavor: Devil's Food Chocolate</li>
+                    <li>Filling: Raspberry Mousse</li>
+                </ul>
+
+                <div class="receipt-item">
+                    <span><strong>Tier 2:</strong> 6-inch Round Double Layer</span>
+                    <span>$20.00</span>
+                </div>
+                <ul class="receipt-details">
+                    <li>Flavor: Almond</li>
+                    <li>Filling: Lemon Curd</li>
+                </ul>
+
+                <div class="receipt-item">
+                    <span><strong>Decorations:</strong></span>
+                    <span>(See Staff)</span>
+                </div>
+                <ul class="receipt-details">
+                    <li>Writing: "Happy Birthday!" (Gold)</li>
+                    <li>Photos: customer_example.jpg</li>
+                </ul>
+                
+                <hr class="receipt-hr">
+
+                <div class="receipt-item total">
+                    <span><strong>Estimated Total:</strong></span>
+                    <span>$80.00</span>
+                </div>
+                <div class="receipt-item total deposit">
+                    <span><strong>50% Deposit Required:</strong></span>
+                    <span>$40.00</span>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 30px;">
+                <label for="credit-card">Enter Payment for Deposit</label>
+                <input type="text" id="credit-card" placeholder="Card Number">
+            </div>
+            
+            <button type="button" class="btn" style="width: 100%; margin-bottom: 10px;">Submit Order & Pay Deposit</button>
+            
+            <button type="button" id="print-receipt-btn" class="btn btn-secondary" style="width: 100%;">
+                Print Receipt
+            </button>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

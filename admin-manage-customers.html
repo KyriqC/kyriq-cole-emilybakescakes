@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Customers - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <section class="card">
+            <h2>Customer Profile</h2>
+            <p><strong>Name:</strong> Jane Doe</p>
+            <p><strong>Phone:</strong> (713) 555-0123</p>
+            <p><strong>Email:</strong> jane.doe@example.com</p>
+            <p><strong>Customer Since:</strong> 03/12/2024</p>
+        </section>
+
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 5px;">Manage Customers</h1>
+                    <p style="color: #666;">View and manage all retail and corporate accounts.</p>
+                </div>
+                <a href="staff-add-customer.html" class="btn">+ Add New Customer</a>
+            </div>
+
+            <div class="card" style="padding: 15px; margin-bottom: 20px; display: flex; gap: 10px;">
+                <input type="search" placeholder="Search by Name, Phone, or Email..." style="padding: 10px; border: 1px solid #ccc; border-radius: 4px; flex-grow: 1;">
+                <button class="btn">Search</button>
+            </div>
+
+            <div class="card" style="padding: 0; overflow: hidden;">
+                <table class="report-table" style="margin-top: 0;">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer Name</th>
+                            <th>Phone</th>
+                            <th>Type</th>
+                            <th>Discount</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>C-1001</td>
+                            <td><strong>John Doe</strong></td>
+                            <td>713-555-1234</td>
+                            <td>Retail</td>
+                            <td>-</td>
+                            <td><a href="staff-customer-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View</a></td>
+                        </tr>
+                        <tr>
+                            <td>C-1003</td>
+                            <td><strong>University of Houston</strong></td>
+                            <td>713-743-2255</td>
+                            <td><span style="background: #e6f4ea; color: green; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Corporate</span></td>
+                            <td>10%</td>
+                            <td><a href="staff-customer-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View</a></td>
+                        </tr>
+                        <tr>
+                            <td>C-1004</td>
+                            <td><strong>Kyriq Cole</strong></td>
+                            <td>281-555-9012</td>
+                            <td>Retail</td>
+                            <td>-</td>
+                            <td><a href="staff-customer-details.html" class="btn-secondary" style="padding: 5px 15px; font-size: 0.8rem;">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Custom Order - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <div class="container">
+            
+            <h1 style="text-align: center; color: var(--primary-color); margin-top: 30px;">Create New Custom Order (Admin)</h1>
+            
+            <div class="stepper-wrapper" style="max-width: 800px; margin: 0 auto 40px auto;">
+                <div class="stepper-item completed">
+                    <div class="step-counter">1</div>
+                    <div style="font-weight: bold;">Customer</div>
+                </div>
+                <div class="stepper-item active">
+                    <div class="step-counter">2</div>
+                    <div style="font-weight: bold;">Product</div>
+                </div>
+                <div class="stepper-item">
+                    <div class="step-counter">3</div>
+                    <div style="font-weight: bold;">Design</div>
+                </div>
+                <div class="stepper-item">
+                    <div class="step-counter">4</div>
+                    <div style="font-weight: bold;">Review</div>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <form id="staff-order-form">
+
+                    <!-- STEP 1: LINK CUSTOMER -->
+                    <h3 style="color: var(--primary-color); border-bottom: 2px solid #eee; padding-bottom: 10px;">Step 1: Link Customer</h3>
+                    <div class="form-group">
+                        <label for="customer-search">Search Existing Customer</label>
+                        <div style="display: flex; gap: 10px;">
+                            <input type="search" id="customer-search" placeholder="Enter Phone or Name (e.g. 713-555...)" style="flex-grow: 1;">
+                            <button type="button" class="btn-secondary">Search</button>
+                        </div>
+                        <small style="color: #666;">Or <a href="staff-add-customer.html">create a new customer profile</a>.</small>
+                    </div>
+
+                    <!-- STEP 2: CHOOSE PRODUCT -->
+                    <h3 style="color: var(--primary-color); border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 30px;">Step 2: Choose Product</h3>
+                    
+                    <div class="form-group">
+                        <label for="product-type">Product Type</label>
+                        <select id="product-type" required>
+                            <option value="">Select a product...</option>
+                            <option value="cake">Custom Cake</option>
+                            <option value="cupcake">Custom Cupcakes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pickup-date">Pickup Date &amp; Time</label>
+                        <input type="datetime-local" id="pickup-date" required>
+                    </div>
+
+                    <!-- CAKE OPTIONS (MULTI-TIER) -->
+                    <div id="cake-options-section" class="hidden-section" style="display: none; background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 20px;">
+                        <h4 style="margin-top: 0;">Cake Details (Tiers &amp; Fillings)</h4>
+                        
+                        <div id="tier-container">
+                            <!-- TIER 1 (BOTTOM) -->
+                            <div class="tier-card" id="tier-1">
+                                <h4 class="tier-title">Tier 1 (Bottom Layer)</h4>
+                                
+                                <div class="form-group">
+                                    <label for="tier-1-size">Size</label>
+                                    <select id="tier-1-size">
+                                        <option value="">Select a size...</option>
+                                        <option value="6in">6-inch Round Double Layer (Serves 4-6)</option>
+                                        <option value="8in">8-inch Round Double Layer (Serves 12-15)</option>
+                                        <option value="10in">10-inch Round Double Layer (Serves 25-30)</option>
+                                        <option value="12in">12-inch Round Double Layer (Serves 35)</option>
+                                        <option value="14in">14-inch Round Double Layer (Serves 40)</option>
+                                        <option value="16in">16-inch Round Double Layer (Serves 85)</option>
+                                        <option value="sheet">Sheet Double Layer (Serves 15-20)</option>
+                                        <option value="half-sheet">1/2 Sheet Double Layer (Serves 30-50)</option>
+                                        <option value="full-sheet">Full Sheet Double Layer (Serves 90-100)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="tier-1-flavor">Cake Flavor</label>
+                                    <select id="tier-1-flavor">
+                                        <option value="">Select a flavor...</option>
+                                        <option value="vanilla">Vanilla</option>
+                                        <option value="almond">Almond</option>
+                                        <option value="yellow">Yellow</option>
+                                        <option value="devils_food">Devil's Food Chocolate</option>
+                                        <option value="chocolate">Chocolate</option>
+                                        <option value="strawberry">Strawberry</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="tier-1-filling-1">Filling (Layer 1)</label>
+                                    <select id="tier-1-filling-1">
+                                        <option value="none">No Filling</option>
+                                        <option value="white_buttercream">White Buttercream</option>
+                                        <option value="choc_buttercream">Chocolate Buttercream</option>
+                                        <option value="almond_buttercream">Almond Buttercream</option>
+                                        <option value="cream_cheese">Cream Cheese</option>
+                                        <option value="lemon_curd">Lemon Curd</option>
+                                        <option value="strawberry">Strawberry</option>
+                                        <option value="rum_strawberry">Rum/Strawberry</option>
+                                        <option value="raspberry">Raspberry</option>
+                                        <option value="pecan_praline">Pecan Praline</option>
+                                        <option value="choc_mousse">Chocolate Mousse</option>
+                                        <option value="lemon_mousse">Lemon Mousse</option>
+                                        <option value="strawberry_mousse">Strawberry Mousse</option>
+                                        <option value="raspberry_mousse">Raspberry Mousse</option>
+                                        <option value="white_choc_mousse">White Chocolate Mousse</option>
+                                        <option value="mango_mousse">Mango Mousse</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="tier-1-filling-2">Filling (Layer 2 - Optional)</label>
+                                    <select id="tier-1-filling-2">
+                                        <option value="none">No Filling</option>
+                                        <option value="white_buttercream">White Buttercream</option>
+                                        <option value="choc_buttercream">Chocolate Buttercream</option>
+                                        <option value="almond_buttercream">Almond Buttercream</option>
+                                        <option value="cream_cheese">Cream Cheese</option>
+                                        <option value="lemon_curd">Lemon Curd</option>
+                                        <option value="strawberry">Strawberry</option>
+                                        <option value="rum_strawberry">Rum/Strawberry</option>
+                                        <option value="raspberry">Raspberry</option>
+                                        <option value="pecan_praline">Pecan Praline</option>
+                                        <option value="choc_mousse">Chocolate Mousse</option>
+                                        <option value="lemon_mousse">Lemon Mousse</option>
+                                        <option value="strawberry_mousse">Strawberry Mousse</option>
+                                        <option value="raspberry_mousse">Raspberry Mousse</option>
+                                        <option value="white_choc_mousse">White Chocolate Mousse</option>
+                                        <option value="mango_mousse">Mango Mousse</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" id="add-tier-btn" class="btn-secondary" style="width: 100%; margin-top: 15px;">+ Add Another Tier</button>
+                        <p style="color:#666; font-size:0.9rem; margin-top:10px;">
+                            If you only need 1 or 2 tiers, simply leave the extra tiers blank. Tier 1 is the bottom-most layer.
+                        </p>
+                    </div>
+
+                    <!-- CUPCAKE OPTIONS -->
+                    <div id="cupcake-options-section" class="hidden-section" style="display: none; background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 20px;">
+                        <h4 style="margin-top: 0;">Cupcake Details</h4>
+                        <div class="form-group">
+                            <label for="cupcake-quantity">Quantity</label>
+                            <select id="cupcake-quantity">
+                                <option value="">Select a quantity...</option>
+                                <option value="12">One Dozen (12)</option>
+                                <option value="24">Two Dozen (24)</option>
+                                <option value="36">Three Dozen (36)</option>
+                                <option value="48">Four Dozen (48)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cupcake-flavor">Cake Flavor</label>
+                            <select id="cupcake-flavor">
+                                <option value="">Select a flavor...</option>
+                                <option value="vanilla">Vanilla</option>
+                                <option value="almond">Almond</option>
+                                <option value="yellow">Yellow</option>
+                                <option value="devils_food">Devil's Food Chocolate</option>
+                                <option value="chocolate">Chocolate</option>
+                                <option value="strawberry">Strawberry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cupcake-icing">Icing Flavor</label>
+                            <select id="cupcake-icing">
+                                <option value="white_buttercream">White Buttercream</option>
+                                <option value="choc_buttercream">Chocolate Buttercream</option>
+                                <option value="almond_buttercream">Almond Buttercream</option>
+                                <option value="white_choc_buttercream">White Chocolate Buttercream</option>
+                                <option value="cream_cheese">Cream Cheese</option>
+                                <option value="choc_ganache">Chocolate Ganache</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cupcake-filling">Filling (in top center)</label>
+                            <select id="cupcake-filling">
+                                <option value="none">No Filling</option>
+                                <option value="white_buttercream">White Buttercream</option>
+                                <option value="choc_buttercream">Chocolate Buttercream</option>
+                                <option value="almond_buttercream">Almond Buttercream</option>
+                                <option value="cream_cheese">Cream Cheese</option>
+                                <option value="lemon_curd">Lemon Curd</option>
+                                <option value="strawberry">Strawberry</option>
+                                <option value="rum_strawberry">Rum/Strawberry</option>
+                                <option value="raspberry">Raspberry</option>
+                                <option value="pecan_praline">Pecan Praline</option>
+                                <option value="choc_mousse">Chocolate Mousse</option>
+                                <option value="lemon_mousse">Lemon Mousse</option>
+                                <option value="strawberry_mousse">Strawberry Mousse</option>
+                                <option value="raspberry_mousse">Raspberry Mousse</option>
+                                <option value="white_choc_mousse">White Chocolate Mousse</option>
+                                <option value="mango_mousse">Mango Mousse</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: DECORATION -->
+                    <h3 style="color: var(--primary-color); border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 30px;">Step 3: Decoration</h3>
+                    
+                    <div class="form-group">
+                        <label>Writing on Cake (Color)</label>
+                        <div class="swatch-container">
+                            <div class="color-swatch selected" data-color="black" style="background-color: black;" title="Black"></div>
+                            <div class="color-swatch" data-color="red" style="background-color: #d9534f;" title="Red"></div>
+                            <div class="color-swatch" data-color="blue" style="background-color: #007bff;" title="Royal Blue"></div>
+                            <div class="color-swatch" data-color="pink" style="background-color: pink;" title="Baby Pink"></div>
+                            <div class="color-swatch" data-color="gold" style="background-color: gold;" title="Gold"></div>
+                            <div class="color-swatch" data-color="silver" style="background-color: silver;" title="Silver"></div>
+                        </div>
+                        <input type="hidden" id="writing-color-input" name="writing-color" value="black">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="writing-text">Message Text</label>
+                        <input type="text" id="writing-text" placeholder="e.g. 'Happy Birthday!'">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Upload Inspiration Photo</label>
+                        <input type="file" id="photo-upload">
+                    </div>
+
+                    <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd;">
+                        <p style="font-weight: bold; font-size: 1.2rem; text-align: right;">Estimated Deposit: $40.00</p>
+                        <button type="submit" class="btn" style="width: 100%; font-size: 1.2rem;">Create Order &amp; Take Payment</button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

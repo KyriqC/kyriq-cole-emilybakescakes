@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Order - Emily Bakes Cake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-public-placeholder"></div>
+
+    <main>
+        <div class="form-container" style="max-width: 900px;">
+            <form id="order-form" action="order-confirmation.html">
+                
+                <h2 style="text-align: center; color: var(--primary-color);">Create Your Custom Order</h2>
+
+                <fieldset class="form-section">
+                    <legend>Step 1: General Details</legend>
+
+                    <div class="form-group">
+                        <label for="product-type">Product Type</label>
+                        <select id="product-type" required>
+                            <option value="">Select a product...</option>
+                            <option value="cake">Custom Cake</option>
+                            <option value="cupcake">Custom Cupcakes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pickup-date">Requested Pickup Date & Time</label>
+                        <input type="datetime-local" id="pickup-date" required>
+                        <small>Custom cakes should be ordered at least 2 days in advance.</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="order-copy-upload">Upload an "Example Copy" Photo</label>
+                        <input type="file" id="order-copy-upload">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edible-photo-upload">Upload "Edible Sugar-Based 'Photo'"</label>
+                        <input type="file" id="edible-photo-upload">
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section hidden-section" id="cake-options-section">
+                    <legend>Step 2: Customize Your Cake</legend>
+                    
+                    <div id="tier-container">
+                        <div class="tier-card" id="tier-1">
+                            <h4 class="tier-title">Tier 1 (Bottom Layer)</h4>
+                            
+                            <div class="form-group">
+                                <label for="tier-1-size">Size</label>
+                                <select id="tier-1-size">
+                                    <option value="">Select a size...</option>
+                                    <option value="6in">6-inch Round Double Layer (Serves 4-6)</option>
+                                    <option value="8in">8-inch Round Double Layer (Serves 12-15)</option>
+                                    <option value="10in">10-inch Round Double Layer (Serves 25-30)</option>
+                                    <option value="12in">12-inch Round Double Layer (Serves 35)</option>
+                                    <option value="14in">14-inch Round Double Layer (Serves 40)</option>
+                                    <option value="16in">16-inch Round Double Layer (Serves 85)</option>
+                                    <option value="sheet">Sheet Double Layer (Serves 15-20)</option>
+                                    <option value="half-sheet">1/2 Sheet Double Layer (Serves 30-50)</option>
+                                    <option value="full-sheet">Full Sheet Double Layer (Serves 90-100)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="tier-1-flavor">Cake Flavor</label>
+                                <select id="tier-1-flavor">
+                                    <option value="">Select a flavor...</option>
+                                    <option value="vanilla">Vanilla</option>
+                                    <option value="almond">Almond</option>
+                                    <option value="yellow">Yellow</option>
+                                    <option value="devils_food">Devil's Food Chocolate</option>
+                                    <option value="chocolate">Chocolate</option>
+                                    <option value="strawberry">Strawberry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="tier-1-filling-1">Filling (Layer 1)</label>
+                                <select id="tier-1-filling-1">
+                                    <option value="none">No Filling</option>
+                                    <option value="white_buttercream">White Buttercream</option>
+                                    <option value="choc_buttercream">Chocolate Buttercream</option>
+                                    <option value="almond_buttercream">Almond Buttercream</option>
+                                    <option value="cream_cheese">Cream Cheese</option>
+                                    <option value="lemon_curd">Lemon Curd</option>
+                                    <option value="strawberry">Strawberry</option>
+                                    <option value="rum_strawberry">Rum/Strawberry</option>
+                                    <option value="raspberry">Raspberry</option>
+                                    <option value="pecan_praline">Pecan Praline</option>
+                                    <option value="choc_mousse">Chocolate Mousse</option>
+                                    <option value="lemon_mousse">Lemon Mousse</option>
+                                    <option value="strawberry_mousse">Strawberry Mousse</option>
+                                    <option value="raspberry_mousse">Raspberry Mousse</option>
+                                    <option value="white_choc_mousse">White Chocolate Mousse</option>
+                                    <option value="mango_mousse">Mango Mousse</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="tier-1-filling-2">Filling (Layer 2 - Optional)</label>
+                                <select id="tier-1-filling-2">
+                                    <option value="none">No Filling</option>
+                                    <option value="white_buttercream">White Buttercream</option>
+                                    <option value="choc_buttercream">Chocolate Buttercream</option>
+                                    <option value="almond_buttercream">Almond Buttercream</option>
+                                    <option value="cream_cheese">Cream Cheese</option>
+                                    <option value="lemon_curd">Lemon Curd</option>
+                                    <option value="strawberry">Strawberry</option>
+                                    <option value="rum_strawberry">Rum/Strawberry</option>
+                                    <option value="raspberry">Raspberry</option>
+                                    <option value="pecan_praline">Pecan Praline</option>
+                                    <option value="choc_mousse">Chocolate Mousse</option>
+                                    <option value="lemon_mousse">Lemon Mousse</option>
+                                    <option value="strawberry_mousse">Strawberry Mousse</option>
+                                    <option value="raspberry_mousse">Raspberry Mousse</option>
+                                    <option value="white_choc_mousse">White Chocolate Mousse</option>
+                                    <option value="mango_mousse">Mango Mousse</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="button" id="add-tier-btn" class="btn" style="width: 100%; background-color: #5cb85c; margin-top: 15px;">+ Add Another Tier</button>
+                    
+                </fieldset>
+
+                <fieldset class="form-section hidden-section" id="cupcake-options-section">
+                    <legend>Step 2: Customize Your Cupcakes</legend>
+                    
+                    <div class="form-group">
+                        <label for="cupcake-quantity">Quantity</label>
+                        <select id="cupcake-quantity">
+                            <option value="12">One Dozen (12)</option>
+                            <option value="24">Two Dozen (24)</option>
+                            <option value="36">Three Dozen (36)</option>
+                            <option value="48">Four Dozen (48)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cupcake-flavor">Cake Flavor</label>
+                        <select id="cupcake-flavor">
+                            <option value="vanilla">Vanilla</option>
+                            <option value="almond">Almond</option>
+                            <option value...
+                            <option value="yellow">Yellow</option>
+                            <option value="devils_food">Devil's Food Chocolate</option>
+                            <option value="chocolate">Chocolate</option>
+                            <option value="strawberry">Strawberry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cupcake-icing">Icing Flavor</label>
+                        <select id="cupcake-icing">
+                            <option value="white_buttercream">White Buttercream</option>
+                            <option value="choc_buttercream">Chocolate Buttercream</option>
+                            <option value="almond_buttercream">Almond Buttercream</option>
+                            <option value="white_choc_buttercream">White Chocolate Buttercream</option>
+                            <option value="cream_cheese">Cream Cheese</option>
+                            <option value="choc_ganache">Chocolate Ganache</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cupcake-filling">Filling (in top center)</label>
+                        <select id="cupcake-filling">
+                            <option value="none">No Filling</option>
+                            <option value="white_buttercream">White Buttercream</option>
+                            <option value="choc_buttercream">Chocolate Buttercream</option>
+                            <option value="almond_buttercream">Almond Buttercream</option>
+                            <option value="cream_cheese">Cream Cheese</option>
+                            <option value="lemon_curd">Lemon Curd</option>
+                            <option value="strawberry">Strawberry</option>
+                            <option value="rum_strawberry">Rum/Strawberry</option>
+                            <option value="raspberry">Raspberry</option>
+                            <option value="pecan_praline">Pecan Praline</option>
+                            <option value="choc_mousse">Chocolate Mousse</option>
+                            <option value="lemon_mousse">Lemon Mousse</option>
+                            <option value="strawberry_mousse">Strawberry Mousse</option>
+                            <option value="raspberry_mousse">Raspberry Mousse</option>
+                            <option value="white_choc_mousse">White Chocolate Mousse</option>
+                            <option value="mango_mousse">Mango Mousse</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Step 3: Overall Decorations & Notes</legend>
+                    <div class="form-group">
+                        <label for="writing-text">Writing on Cake/Cupcakes</label>
+                        <input type="text" id="writing-text" placeholder="e.g., 'Happy Birthday, Mom!'">
+                    </div>
+                    <div class="form-group">
+                        <label for="writing-color">Writing Color</label>
+                        <select id="writing-color">
+                            <option value="">Select a color...</option>
+                            <option value="black">Black</option>
+                            <option value="red">Red</option>
+                            <option value="royal_blue">Royal Blue</option>
+                            <option value="baby_pink">Baby Pink</option>
+                            <option value="gold">Gold</option>
+                            <option value="gray_silver">Gray / Silver</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="decorations">Other Decoration Ideas</label>
+                        <textarea id="decorations" rows="4" placeholder="e.g., Buttercream Flowers (Baby Pink), Ribbons (Silver), Plastic Dinosaurs..."></textarea>
+                    </div>
+                </fieldset>
+
+                <div style="padding: 20px;">
+                    <p style="font-weight: bold; font-size: 1.2rem; color: var(--primary-color);">A 50% deposit is required for all custom orders.</p>
+                    <p>Prices for complex decorated cakes will be negotiated and confirmed by staff.</p>
+                    <button type="submit" class="btn" style="width: 100%; font-size: 1.2rem;">Proceed to Checkout</button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

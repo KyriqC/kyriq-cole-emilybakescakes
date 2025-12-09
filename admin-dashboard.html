@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Emily Bakes Cake</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific Styles for Dashboard Charts & Metrics */
+        .metric-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .metric-info h3 { margin: 0; font-size: 0.9rem; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+        .metric-info p { margin: 5px 0 0; font-size: 1.8rem; font-weight: bold; color: var(--text-dark); }
+        .metric-trend { font-size: 0.9rem; font-weight: bold; }
+        .trend-up { color: #2e8b57; }   /* Green for positive */
+        .trend-down { color: #dc3545; } /* Red for negative */
+
+        /* Dashboard Grid Layout */
+        .dashboard-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr; /* 2/3 Left, 1/3 Right */
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* Simple CSS Bar Chart */
+        .chart-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            height: 200px;
+            padding-top: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .bar-group { text-align: center; width: 100%; margin: 0 5px; }
+        .bar {
+            background-color: var(--primary-color);
+            width: 60%;
+            margin: 0 auto;
+            border-radius: 4px 4px 0 0;
+            transition: height 0.5s ease;
+            opacity: 0.8;
+        }
+        .bar:hover { opacity: 1; transform: scaleY(1.05); transform-origin: bottom; }
+        .bar-label { margin-top: 10px; font-size: 0.85rem; color: #666; }
+
+        /* Activity List */
+        .activity-item {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+        .activity-item:last-child { border-bottom: none; }
+        .activity-icon {
+            width: 35px; height: 35px; border-radius: 50%; background: #f0fdf4; 
+            color: var(--primary-color); display: flex; justify-content: center; align-items: center; margin-right: 15px; font-size: 1.2rem;
+        }
+
+        @media (max-width: 900px) {
+            .dashboard-layout { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 30px;">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 5px;">Admin Overview</h1>
+                    <p style="color: #666;">Welcome back, Emily. Here is what's happening today.</p>
+                </div>
+                <div style="text-align: right;">
+                    <span style="background: #e6f4ea; color: var(--primary-color); padding: 5px 15px; border-radius: 15px; font-weight: bold;">
+                        System Status: Operational
+                    </span>
+                </div>
+            </div>
+
+            <div class="dashboard-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Orders Pending</h3>
+                        <p>5</p>
+                    </div>
+                    <div class="metric-trend trend-up">↑ 2 New</div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Weekly Revenue</h3>
+                        <p>$4,250</p>
+                    </div>
+                    <div class="metric-trend trend-up">↑ 12% vs last week</div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Active Staff</h3>
+                        <p>4</p>
+                    </div>
+                    <div class="metric-trend" style="color: #666;">On Shift</div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Avg Order Value</h3>
+                        <p>$85.00</p>
+                    </div>
+                    <div class="metric-trend trend-down">↓ 3% vs last week</div>
+                </div>
+
+            </div>
+
+            <div class="dashboard-layout">
+                
+                <div>
+                    <div class="card">
+                        <h3 style="margin-top: 0; color: var(--text-dark);">Revenue Trends (Last 7 Days)</h3>
+                        <div class="chart-container">
+                            <div class="bar-group"><div class="bar" style="height: 40%;"></div><div class="bar-label">Mon</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 55%;"></div><div class="bar-label">Tue</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 30%;"></div><div class="bar-label">Wed</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 70%;"></div><div class="bar-label">Thu</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 85%;"></div><div class="bar-label">Fri</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 95%;"></div><div class="bar-label">Sat</div></div>
+                            <div class="bar-group"><div class="bar" style="height: 20%;"></div><div class="bar-label">Sun</div></div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="margin-top: 0; color: var(--text-dark);">Recent System Activity</h3>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">📝</div>
+                            <div>
+                                <strong>New Order #10055 Received</strong><br>
+                                <small style="color: #666;">Customer: Alice Wonderland • 10 mins ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon">✅</div>
+                            <div>
+                                <strong>Order #10048 Completed</strong><br>
+                                <small style="color: #666;">Status updated by Emily • 45 mins ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon">👤</div>
+                            <div>
+                                <strong>New Customer Registered</strong><br>
+                                <small style="color: #666;">Bob Builder (Corporate) • 2 hours ago</small>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card" style="background-color: var(--primary-color); color: white; border: none;">
+                        <h3 style="margin-top: 0; color: white;">Quick Actions</h3>
+                        <p style="margin-bottom: 20px; opacity: 0.9;">Common tasks for the manager.</p>
+                        
+                        <a href="staff-new-order.html" class="btn" style="width: 100%; margin-bottom: 10px; background: white; color: var(--primary-color); text-align: left;">
+                            + Create New Order
+                        </a>
+                        <a href="staff-add-customer.html" class="btn" style="width: 100%; margin-bottom: 10px; background: rgba(255,255,255,0.2); text-align: left;">
+                            + Add New Customer
+                        </a>
+                        <a href="admin-manage-products.html" class="btn" style="width: 100%; margin-bottom: 10px; background: rgba(255,255,255,0.2); text-align: left;">
+                            Manage Inventory
+                        </a>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="margin-top: 0; color: var(--text-dark);">Top Sellers (This Week)</h3>
+                        <table class="report-table" style="font-size: 0.9rem;">
+                            <thead>
+                                <tr style="background: none;">
+                                    <th style="background: none; color: #666; padding: 5px;">Product</th>
+                                    <th style="background: none; color: #666; padding: 5px; text-align: right;">Vol</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="padding: 10px 5px;">Devil's Food Choc</td>
+                                    <td style="padding: 10px 5px; text-align: right; font-weight: bold;">35</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 10px 5px;">Vanilla Round 8"</td>
+                                    <td style="padding: 10px 5px; text-align: right; font-weight: bold;">28</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 10px 5px;">Lemon Curd Fill</td>
+                                    <td style="padding: 10px 5px; text-align: right; font-weight: bold;">25</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div style="margin-top: 15px; text-align: center;">
+                            <a href="admin-product-report.html" style="color: var(--primary-color); font-weight: bold; text-decoration: none;">View Full Report &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>

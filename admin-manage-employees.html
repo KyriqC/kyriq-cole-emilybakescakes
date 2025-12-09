@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Employees - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div id="header-admin-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <div>
+                    <h1 style="color: var(--primary-color); margin-bottom: 5px;">Manage Employees</h1>
+                    <p style="color: #666;">View active staff and roles.</p>
+                </div>
+                <a href="admin-add-new-employee.html" class="btn">+ Add New Employee</a>
+            </div>
+
+            <div class="card" style="padding: 0; overflow: hidden;">
+                <table class="report-table" style="margin-top: 0;">
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Name</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employee-table-body">
+                        <tr><td colspan="5" style="padding: 20px; text-align:center;">Loading staff data...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 style="margin-top: 40px; color: var(--primary-color);">Staff Performance Snapshot</h3>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h4>Top Sales (This Month)</h4>
+                    <p style="font-size: 1.2rem; font-weight: bold;">Mauricio Valbuena</p>
+                    <p style="color: green;">$4,500.00 Revenue</p>
+                </div>
+                <div class="card">
+                    <h4>Most Orders Completed</h4>
+                    <p style="font-size: 1.2rem; font-weight: bold;">Jonathan (Baker)</p>
+                    <p style="color: green;">145 Items Baked</p>
+                </div>
+                <div class="card">
+                    <h4>Customer Satisfaction</h4>
+                    <p style="font-size: 1.2rem; font-weight: bold;">Emily (Decorator)</p>
+                    <p style="color: green;">5.0/5.0 Rating</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>
